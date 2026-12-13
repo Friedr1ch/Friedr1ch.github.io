@@ -5,6 +5,7 @@
 - <strong>Berlin</strong> (2026). <理论力学>第一章检测. <a href="/static/papers/theoretical_mechanicsT1.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
 - <strong>Berlin</strong> (2026). <理论力学>第二章检测. <a href="/static/papers/theoretical_mechanicsT2.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
 - <strong>Berlin</strong> (2026). <理论力学>第三章检测. <a href="/static/papers/theoretical_mechanicsT3.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+- <strong>Berlin</strong> (2026). <理论力学>第四、五章检测. <a href="/static/papers/theoretical_mechanicsT4.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
 #### Optics
 
 - <strong>Berlin</strong> (2026). <光学>2022期末B卷. <a href="/static/papers/optics_2022B_finaltest.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
